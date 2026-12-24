@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "a2a-governance-bridge-mcp"
-version = "1.1.13"
+version = "1.1.14"
 readme = "README.md"
 description = "A2A Governance Bridge MCP server. Tools: verify agent compliance, authorize a2a transaction, get trust registry. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-a2a-governance-bridge-mcp = "server:main"
-a2a_governance_bridge_mcp = "server:main"
+a2a-governance-bridge-mcp = "a2a_governance_bridge_mcp.server:main"
+a2a_governance_bridge_mcp = "a2a_governance_bridge_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["a2a_governance_bridge_mcp"]

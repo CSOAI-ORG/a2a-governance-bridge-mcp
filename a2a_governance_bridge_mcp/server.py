@@ -6,7 +6,7 @@ A2A Governance Bridge MCP — MEOK AI Labs. First agent-to-agent compliance prot
 
 import sys, os
 
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, os, hashlib
 from datetime import datetime, timezone
